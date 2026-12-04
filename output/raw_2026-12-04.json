@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-04",
+  "prices": {
+    "timestamp": "2026-12-04T10:53:40.027890+00:00",
+    "stooq_futures": {
+      "source": "Stooq futures (CB.F / CL.F)",
+      "data": {},
+      "error": "no data"
+    },
+    "spot_daily": {
+      "source": "EIA daily spot",
+      "data": {
+        "wti": {
+          "price": 86.72,
+          "period": "2026-12-01"
+        },
+        "brent": {
+          "price": 98.28,
+          "period": "2026-12-01"
+        }
+      }
+    },
+    "eia_crude": {
+      "source": "EIA weekly (stale, reference only)",
+      "data": {
+        "wti": {
+          "price": "82.78",
+          "period": "2026-11-27",
+          "unit": "USD/bbl"
+        },
+        "brent": {
+          "price": "95.43",
+          "period": "2026-11-27",
+          "unit": "USD/bbl"
+        }
+      }
+    },
+    "eia_products": {
+      "source": "EIA petroleum products",
+      "data": {}
+    },
+    "freightos_fbx": {
+      "source": "Freightos FBX",
+      "data": {
+        "extracted_rates": [
+          "9",
+          "9",
+          "40",
+          "3,424.50",
+          "01",
+          "02"
+        ]
+      },
+      "headlines": []
+    },
+    "baltic_td3c": {
+      "source": "HellenicShipping/Baltic TD3C",
+      "data": {},
+      "articles": []
+    },
+    "alphaliner": {
+      "source": "Alphaliner",
+      "headlines": []
+    },
+    "singapore_inventory": {
+      "source": "IE Singapore",
+      "data": {},
+      "error": "[Errno -2] Name or service not known"
+    }
+  },
+  "geopolitics": {
+    "timestamp": "2026-12-04T10:54:07.758873+00:00",
+    "reuters": {
+      "source": "Reuters",
+      "headlines": [],
+      "filtered": []
+    },
+    "centcom": {
+      "source": "CENTCOM",
+      "releases": [],
+      "filtered": []
+    },
+    "ofac": {
+      "source": "OFAC/Treasury",
+      "actions": [
+        "About OFAC History Introductory Document Video Overview",
+        "Introductory Document",
+        "Video Overview",
+        "Recent Actions",
+        "Sanctions Lists Sanctions List Service Specially Designated Nationals (SDN) List Consolidated Sanctions List (Non-SDN Lists) Other OFAC Sanctions Lists Sanctions List Search",
+        "Sanctions List Service",
+        "Specially Designated Nationals (SDN) List",
+        "Consolidated Sanctions List (Non-SDN Lists)",
+        "Other OFAC Sanctions Lists",
+        "Sanctions List Search",
+        "Sanctions Programs Russia-related Sanctions Iran Sanctions North Korea Sanctions Cuba Sanctions Counter Narcotics Sanctions Cyber-related Sanctions Venezuela-related Sanctions Complete List of Sanctions Programs and Country Information",
+        "Russia-related Sanctions",
+        "Iran Sanctions",
+        "North Korea Sanctions",
+        "Cuba Sanctions",
+        "Counter Narcotics Sanctions",
+        "Cyber-related Sanctions",
+        "Venezuela-related Sanctions",
+        "Complete List of Sanctions Programs and Country Information",
+        "Submit a Report",
+        "Recent Actions"
+      ],
+      "filtered": [
+        "Sanctions Programs Russia-related Sanctions Iran Sanctions North Korea Sanctions Cuba Sanctions Counter Narcotics Sanctions Cyber-related Sanctions Venezuela-related Sanctions Complete List of Sanctions Programs and Country Information",
+        "Iran Sanctions"
+      ]
+    },
+    "shipping": {
+      "source": "HellenicShipping",
+      "headlines": [],
+      "filtered": []
+    },
+    "iran_official": {
+      "source": "Tasnim (Iran)",
+      "headlines": [],
+      "filtered": [],
+      "error": "[Errno -2] Name or service not known"
+    },
+    "aramco": {
+      "source": "Aramco",
+      "headlines": [],
+      "filtered": [],
+      "error": "The read operation timed out"
+    }
+  },
+  "southeast_asia": {
+    "timestamp": "2026-12-04T10:54:13.598457+00:00",
+    "philippines_doe": {
+      "source": "Philippines DOE",
+      "data": {},
+      "price_rows": [],
+      "headlines": []
+    },
+    "indonesia_b50": {
+      "source": "Indonesia ESDM / Pertamina",
+      "data": {},
+      "headlines": []
+    },
+    "malaysia_cpo": {
+      "source": "MPOB / Bursa CPO",
+      "data": {
+        "mentions": []
+      }
+    }
+  }
+}
